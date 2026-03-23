@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- HealthKit 使用说明 -->
+    <key>NSHealthShareUsageDescription</key>
+    <string>CCLove 需要读取你的心率和步数，用于与你的另一半分享健康状态。</string>
+    
+    <!-- 允许本地网络通信（调试用） -->
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>CCLove 需要连接本地服务器来同步数据。</string>
+    
+    <!-- App Transport Security: 允许 HTTP（仅用于开发调试） -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+</dict>
+</plist>

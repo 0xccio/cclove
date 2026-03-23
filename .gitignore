@@ -1,0 +1,16 @@
+# Go
+server/cclove-server*
+server/cclove-server.exe
+
+# macOS
+.DS_Store
+
+# Xcode
+*.xcuserdata
+*.xcworkspace
+DerivedData/
+build/
+
+# IDE
+.idea/
+.vscode/
